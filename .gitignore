@@ -1,0 +1,28 @@
+# Tanner model data: do not publish
+sizing_scripts/gen250_tt.mod
+sizing_scripts/extract_model.py
+*.tparams
+*.lib
+
+# Large search logs
+sizing_scripts/opt2/stageA.json
+sizing_scripts/opt3/screen.json
+sizing_scripts/opt3/cma*.json
+sizing_scripts/opt3/gridtune.json
+
+# T-Spice working files
+*.tsim
+*.tsdb
+*.tsdat
+*.tsop
+*.tsstr
+*.tsmonte
+*.tsub
+*.txr
+*.hwm*
+
+# Python and LaTeX
+__pycache__/
+*.aux
+*.out
+*.synctex.gz

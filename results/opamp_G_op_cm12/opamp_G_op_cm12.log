@@ -1,0 +1,60 @@
+T-Spice - Tanner SPICE
+Version 2019.2
+License validated.
+Product Release ID: T-Spice Win64 2019.2.20191010.20:08:57
+Copyright (C)1988-2019 Mentor, a Siemens Business
+
+Input folder         = D:\EE633_ANALOG_DESIGN_COURSE\Project_Files_and_Report\
+Output folder        = D:\EE633_ANALOG_DESIGN_COURSE\Project_Files_and_Report\opamp_G_op_cm12
+
+	Parsing "D:\EE633_ANALOG_DESIGN_COURSE\Project_Files_and_Report\opamp_G_op_cm12.sp"
+	Reading library entry "TT" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "GEN" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "GEN_LVS" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "Diodes" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "RES_CAP_GEN" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "SIM_SUBCIRCUITS" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "TT_NMOS" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "NMOS_MODEL" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "TT_PMOS" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "PMOS_MODEL" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "RES_TYP" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "RES_SUBCIRCUITS" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "CAP_TYP" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "CAP_SUBCIRCUITS" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "TT_Bipolar" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+	Reading library entry "Bipolars" from "C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Models\Generic_250nm.lib"
+
+Start of opamp_G_op_cm12.sp
+Loaded BSIM3v33 model library, Berkeley BSIM3 v3.3.0
+Loaded BSIM3v31 model library, Berkeley BSIM3 v3.1.0 with extensions
+Loaded BJT model library, Gummel-Poon Bipolar with extensions
+
+General options:
+        threads = 1
+
+ Device and node counts:
+              MOSFETs -       8
+    MOSFET geometries -       5
+           Capacitors -       2
+      Voltage sources -       3
+      Current sources -       1
+                 VCVS -       1
+   Subckt Definitions -       1
+     Subckt Instances -       0
+    Model Definitions -       9
+      Computed Models -       2
+    Independent nodes -      23
+       Boundary nodes -       4
+          Total nodes -      27
+
+	Opening simulation database "D:\EE633_ANALOG_DESIGN_COURSE\Project_Files_and_Report\opamp_G_op_cm12.tsim"
+
+Parsing                      0.13 seconds
+Setup                        0.04 seconds
+Output                       0.01 seconds
+Overhead                     8.83 seconds
+-----------------------------------------
+Total                        9.03 seconds
+
+Simulation completed

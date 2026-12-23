@@ -1,0 +1,16 @@
+16:47:43 start 0 gen 20 nfe 240 best feasible FoM 34475
+16:47:57 start 0 gen 40 nfe 480 best feasible FoM 39533
+16:48:12 start 0 gen 60 nfe 720 best feasible FoM 43082
+16:48:26 start 0 gen 80 nfe 960 best feasible FoM 47329
+16:48:41 start 0 gen 100 nfe 1200 best feasible FoM 48078
+16:48:54 start 0 gen 120 nfe 1440 best feasible FoM 48902
+16:49:08 start 0 gen 140 nfe 1680 best feasible FoM 49141
+16:49:22 start 0 gen 160 nfe 1920 best feasible FoM 49204
+16:49:26 start 0 END nfe 2004 stop={} best 49211 {'Ib': 16.11302838819049, 'W8': 0.25007744827062467, 'W5': 0.2536530129243508, 'W1': 0.2500044022053686, 'W3': 0.2500233323998767, 'W6': 2.7080959375528324, 'Vdc': 1.7999756054986813}
+16:49:39 start 1 gen 20 nfe 240 best feasible FoM 42318
+16:49:52 start 1 gen 40 nfe 480 best feasible FoM 44427
+16:50:04 start 1 gen 60 nfe 720 best feasible FoM 47616
+16:50:18 start 1 gen 80 nfe 960 best feasible FoM 48938
+16:50:33 start 1 gen 100 nfe 1200 best feasible FoM 49167
+16:50:47 start 1 gen 120 nfe 1440 best feasible FoM 49246
+16:51:01 start 1 gen 140 nfe 1680 best feasible FoM 49256

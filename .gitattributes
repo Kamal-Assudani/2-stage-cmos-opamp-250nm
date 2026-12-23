@@ -1,0 +1,5 @@
+* text=auto
+tanner/** -text
+results/** -text
+*.pdf binary
+*.png binary

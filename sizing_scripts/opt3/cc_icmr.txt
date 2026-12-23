@@ -1,0 +1,11 @@
+Design D: Ib=16.9u Mn1=Mn2=0.25u Mp1=Mp2=0.25u Mn3=0.26u Mp3=2.65u Mn5=1.88u Mn4=0.28u Cc=320f CL=1p Vin,dc=1.8
+Cc=320f  min PM over ICMR = 59.839 deg at Vin,dc=1.325  PM@1.8=60.614  f3@1.8=156.78k  FoM=48183
+Cc=322f  min PM over ICMR = 59.936 deg at Vin,dc=1.325  PM@1.8=60.708  f3@1.8=155.85k  FoM=47897
+Cc=324f  min PM over ICMR = 60.033 deg at Vin,dc=1.325  PM@1.8=60.801  f3@1.8=154.93k  FoM=47614
+Cc=326f  min PM over ICMR = 60.128 deg at Vin,dc=1.325  PM@1.8=60.893  f3@1.8=154.01k  FoM=47333
+Cc=328f  min PM over ICMR = 60.222 deg at Vin,dc=1.325  PM@1.8=60.986  f3@1.8=153.11k  FoM=47057
+Cc=330f  min PM over ICMR = 60.316 deg at Vin,dc=1.325  PM@1.8=61.077  f3@1.8=152.22k  FoM=46783
+Cc=332f  min PM over ICMR = 60.409 deg at Vin,dc=1.325  PM@1.8=61.167  f3@1.8=151.34k  FoM=46513
+Cc=334f  min PM over ICMR = 60.502 deg at Vin,dc=1.325  PM@1.8=61.256  f3@1.8=150.47k  FoM=46246
+Cc=336f  min PM over ICMR = 60.593 deg at Vin,dc=1.325  PM@1.8=61.345  f3@1.8=149.62k  FoM=45982
+Cc=338f  min PM over ICMR = 60.683 deg at Vin,dc=1.325  PM@1.8=61.434  f3@1.8=148.77k  FoM=45720

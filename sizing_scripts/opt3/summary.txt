@@ -1,0 +1,32 @@
+===== MAX (Design C)
+fw: Mn1=Mn2=0.25u  Mp1=Mp2=0.25u  Mn3(M5)=0.25u  Mp3(M6)=2.7u  Mn5(M7)=1.89u  Mn4(M8)=0.25u
+I1 = 16.3u   C1 (Cc) = 313f   C2 = 1p   Vin_DC = 1.8 V   Vin_AC = 2 mV, 1 kHz (unchanged)
+FoM = 49087.4   feasible(all guard checks) = True
+A0 = 42.1532 dB = 128.133 V/V  -> T-Spice vdb(Vout) at 10 Hz expected 48.174 dB
+f3dB = 157.829 kHz   fu = 19.024 MHz   PM = 60.632 deg
+Pdiss = 0.27059 mW   Area = 1.5225 um^2   Vout(DC) = 1.3486 V
+ID (uA) M1..M8 [Mn1,Mn2,Mp1,Mp2,Mn3,Mp3,Mn5,Mn4] = [8.518, 8.518, 8.518, 8.518, 17.037, 74.901, 74.901, 16.3]
+2 mV transient Vout = 0.8113 .. 1.7890 V (guard 0.81..1.79, spec 0.80..1.80)
+DC-sweep gain @0.8 V = 133.53 V/V, @1.8 V = 85.27 V/V
+Sat margins min (V): Vin,dc=1.8: 0.397  1.2 V: 0.249  1.8 V: 0.397
+   per-device @1.2 V: [0.911, 0.911, 0.486, 0.486, 0.249, 1.139, 0.805, 0.474]
+SR (buffer) rise/fall = 36.99 / 34.30 V/us ; dt10-90 = 12.98 / 13.99 ns
+Width-sensitivity ratio ID(0.95W)/ID(W) M1..M8 = [0.9847, 0.9847, 0.9672, 0.9672, 0.9856, 0.9506, 0.9548, 0.9862] (rule <= 0.99)
+Vout(DC) at Vin,dc = 1.2: 1.0131 V
+Vout(DC) at Vin,dc = 1.5: 1.2078 V
+===== ROBUST (Design D)
+fw: Mn1=Mn2=0.25u  Mp1=Mp2=0.25u  Mn3(M5)=0.26u  Mp3(M6)=2.65u  Mn5(M7)=1.88u  Mn4(M8)=0.28u
+I1 = 16.9u   C1 (Cc) = 320f   C2 = 1p   Vin_DC = 1.8 V   Vin_AC = 2 mV, 1 kHz (unchanged)
+FoM = 48183.3   feasible(all guard checks) = True
+A0 = 42.0442 dB = 126.535 V/V  -> T-Spice vdb(Vout) at 10 Hz expected 48.065 dB
+f3dB = 156.780 kHz   fu = 18.686 MHz   PM = 60.610 deg
+Pdiss = 0.27132 mW   Area = 1.5175 um^2   Vout(DC) = 1.3489 V
+ID (uA) M1..M8 [Mn1,Mn2,Mp1,Mp2,Mn3,Mp3,Mn5,Mn4] = [8.611, 8.611, 8.611, 8.611, 17.222, 74.404, 74.404, 16.9]
+2 mV transient Vout = 0.8179 .. 1.7843 V (guard 0.81..1.79, spec 0.80..1.80)
+DC-sweep gain @0.8 V = 132.07 V/V, @1.8 V = 83.83 V/V
+Sat margins min (V): Vin,dc=1.8: 0.394  1.2 V: 0.250  1.8 V: 0.394
+   per-device @1.2 V: [0.908, 0.908, 0.487, 0.487, 0.25, 1.139, 0.803, 0.481]
+SR (buffer) rise/fall = 36.48 / 33.89 V/us ; dt10-90 = 13.16 / 14.17 ns
+Width-sensitivity ratio ID(0.95W)/ID(W) M1..M8 = [0.9845, 0.9845, 0.9671, 0.9671, 0.9842, 0.9506, 0.9548, 0.9821] (rule <= 0.99)
+Vout(DC) at Vin,dc = 1.2: 1.0110 V
+Vout(DC) at Vin,dc = 1.5: 1.2067 V

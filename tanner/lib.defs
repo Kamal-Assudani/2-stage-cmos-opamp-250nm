@@ -1,0 +1,10 @@
+DEFINE EE633_PROJECT EE633_PROJECT
+ASSIGN EE633_PROJECT libMode shared
+DEFINE Generic_250nm_Devices C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Generic_250nm\Generic_250nm_Devices
+ASSIGN Generic_250nm_Devices libMode shared
+DEFINE Devices C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Standard_Libraries\Devices
+ASSIGN Devices libMode shared
+DEFINE Misc C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Standard_Libraries\Misc
+ASSIGN Misc libMode shared
+DEFINE SPICE_Sources C:\Users\kamal\Documents\TannerEDA\TannerTools_v2019.2\Process\Standard_Libraries\SPICE_Sources
+ASSIGN SPICE_Sources libMode shared
